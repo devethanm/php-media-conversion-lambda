@@ -1,0 +1,9 @@
+service: app
+provider:
+    name: aws
+plugins:
+    - ./vendor/bref/bref
+functions:
+    hello:
+        handler: media-conversion-handler.php
+        runtime: php-84

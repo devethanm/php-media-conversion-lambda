@@ -1,0 +1,6 @@
+{
+    "require": {
+        "bref/bref": "^3.0",
+        "aws/aws-sdk-php": "^3.385"
+    }
+}
